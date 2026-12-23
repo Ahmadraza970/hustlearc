@@ -39,4 +39,4 @@ HustleArc stores everything **on your own device** (in the app/browser storage).
 
 ---
 
-<p align="center">Made by <strong>Ahmad Raza</strong> — Ahmad Digital Studio · <a href="https://ahmadrazaa.me">ahmadrazaa.me</a> · <a href="https://www.youtube.com/@buildbyahmad">YouTube</a></p>
+<p align="center">Made by <strong>Ahmad Raza</strong> — Freelancer at <a href="https://creatyve.tech">Creatyve Digital — Website &amp; SEO</a> · <a href="https://ahmadrazaa.me">ahmadrazaa.me</a> · <a href="https://www.youtube.com/@buildbyahmad">YouTube</a></p>
